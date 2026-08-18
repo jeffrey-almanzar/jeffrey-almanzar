@@ -1,5 +1,5 @@
 # About
-Senior Software Engineer with 5+ years of experience specialized in full-stack JavaScript development, having led the implementation of multiple projects at RubyLaw, implementing reusable components, fully-responsive templates, and doing system integrations using React, Node, and related technologies.
+Senior Full-Stack Engineer with an MS in Computer Science and 7+ years of experience in React and Node. At American Express, I led the expansion of Freeze Card self-service capabilities across 8 countries, helped improve Customer Profile availability from 99.00% to 99.94%, and helped reduce U.S. customer service calls by ~300K. 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeffrey-almanzar/) 
 
