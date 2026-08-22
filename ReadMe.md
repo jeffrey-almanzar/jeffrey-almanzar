@@ -1,5 +1,5 @@
 # About
-Senior Full-Stack Engineer with an MS in Computer Science and 7+ years of experience in React and Node. At American Express, I led the expansion of Freeze Card self-service capabilities across 8 countries, helped improve Customer Profile availability from 99.00% to 99.94%, and helped reduce U.S. customer service calls by ~300K. 
+Senior Software Engineer with an MS in Computer Science and over 7 years of experience building web applications with React, Node, and related technologies. At American Express, I’ve led Card Management and Customer Profile web initiatives supporting 5M+ annual updates across 9 markets. 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeffrey-almanzar/) 
 
