@@ -9,9 +9,9 @@ MS in Computer Science from Florida International University.
 # Technical Skills
 
 - **Programming Languages:** JavaScript, TypeScript, Python, Go, Java, SQL.
-- **Frontend:** React.js, Next.js, Redux, HTML, CSS, Sass, Tailwind, Storybook, Micro-Frontends, Design Systems, Accessibility (WCAG).
-- **Backend:** Node.js, NestJS, Express.js, FastAPI, REST APIs, GraphQL, gRPC, Microservices, Distributed Systems, Event-Driven Architecture.
-- **AI Engineering:** AI Agents, RAG, LLM APIs (Claude, OpenAI), LangGraph, LangChain, MCP, Embeddings, Vector & Hybrid Search (pgvector), Prompt Engineering, LLM Evaluation, Langfuse, Ollama.
+- **Backend:** Node.js, NestJS, Express.js, FastAPI, REST APIs, GraphQL, gRPC, Microservices, Distributed Systems.
+- **AI:** AI Agents, RAG, LLM APIs (Claude, OpenAI), LangGraph, LangChain, MCP, Embeddings, pgvector, Langfuse, Ollama.
+- **Frontend:** React.js, Next.js, Redux, HTML, CSS, Sass, Tailwind, Storybook, Micro-Frontends, Design Systems, WCAG.
 - **Data & Messaging:** PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka, Temporal, Celery, BullMQ, RabbitMQ.
-- **Cloud & DevOps:** AWS (EC2, ECS Fargate, Lambda, S3, RDS, CloudWatch), Docker, Kubernetes, Terraform, AWS CDK, GitHub Actions, GitLab CI/CD, Jenkins, Git.
-- **Testing & Observability:** Jest, React Testing Library, pytest, Cypress, Playwright, k6, Unit Testing, Integration Testing, E2E Testing, OpenTelemetry, Prometheus, Grafana, Kibana.
+- **Cloud:** AWS (EC2, ECS Fargate, Lambda, S3, RDS, CloudWatch, CDK), Docker, Kubernetes, Terraform, GitHub Actions.
+- **Testing:** Jest, React Testing Library, pytest, Cypress, Playwright, k6, OpenTelemetry, Prometheus, Grafana, Kibana.
