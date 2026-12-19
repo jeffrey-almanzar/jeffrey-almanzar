@@ -23,6 +23,6 @@ My primary areas of focus are:
 - **Cloud & DevOps:** AWS, Docker, Kubernetes, Terraform, AWS CDK, GitHub Actions.
 - **Testing & Observability:** Jest, pytest, Playwright, Cypress, k6, OpenTelemetry, Prometheus, Grafana.
 
-**Build better software, faster. Not just more software.**
+⚡ **Build better software, faster. Not just more software.**
 
-Explore some of the projects I've built below. 👇
+👇 Explore some of the projects I've built below. 
