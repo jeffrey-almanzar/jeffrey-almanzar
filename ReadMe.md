@@ -1,17 +1,28 @@
-# About
+## About
 
-Senior Software Engineer with 7+ years of experience building full-stack web applications using React, TypeScript, and Node.js, plus hands-on experience developing AI agents and RAG systems in Python. At American Express, I built features for Digital Wallets and Card Management services across 9 countries, supporting 10M+ transactions per month.
+I'm a Senior Software Engineer with 7+ years of experience building scalable web applications, backend services, and software integrations, with hands-on experience developing AI-powered systems.
 
-MS in Computer Science from Florida International University.
+I help engineering teams build and scale reliable software, integrate AI into their products and workflows, and ship features faster without compromising quality.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeffrey-almanzar/)
+At American Express, I developed software for Digital Wallets and Card Management services, supporting 10M+ monthly transactions and enabling feature launches across 9 international markets.
 
-# Technical Skills
+My primary areas of focus are:
+- Software Architecture & System Design
+- Backend Engineering
+- Distributed Systems
+- AI Engineering & Automation
+- Full-Stack Development
 
-- **Programming Languages:** JavaScript, TypeScript, Python, Go, Java, SQL.
-- **Backend:** Node.js, NestJS, Express.js, FastAPI, REST APIs, GraphQL, gRPC, Microservices, Distributed Systems.
-- **AI:** AI Agents, RAG, LLM APIs (Claude, OpenAI), LangGraph, LangChain, MCP, Embeddings, pgvector, Langfuse, Ollama.
-- **Frontend:** React.js, Next.js, Redux, HTML, CSS, Sass, Tailwind, Storybook, Micro-Frontends, Design Systems, WCAG.
-- **Data & Messaging:** PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka, Temporal, Celery, BullMQ, RabbitMQ.
-- **Cloud:** AWS (EC2, ECS Fargate, Lambda, S3, RDS, CloudWatch, CDK), Docker, Kubernetes, Terraform, GitHub Actions.
-- **Testing:** Jest, React Testing Library, pytest, Cypress, Playwright, k6, OpenTelemetry, Prometheus, Grafana, Kibana.
+## Technical Skills
+
+- **Languages:** TypeScript, JavaScript, Python, Go, Java, SQL.
+- **Backend:** Node.js, NestJS, Express.js, FastAPI, REST, GraphQL, gRPC, Microservices.
+- **AI Engineering:** AI Agents, RAG, LLM APIs, LangGraph, LangChain, MCP, pgvector, Langfuse, Ollama.
+- **Frontend:** React, Next.js, Redux, Tailwind, Storybook, Design Systems, WCAG.
+- **Data & Messaging:** PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka, RabbitMQ, Temporal, Celery, BullMQ.
+- **Cloud & DevOps:** AWS, Docker, Kubernetes, Terraform, AWS CDK, GitHub Actions.
+- **Testing & Observability:** Jest, pytest, Playwright, Cypress, k6, OpenTelemetry, Prometheus, Grafana.
+
+**Build better software, faster. Not just more software.**
+
+Explore some of the projects I've built below. 👇
